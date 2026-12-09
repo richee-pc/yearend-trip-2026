@@ -28,7 +28,8 @@ main{position:relative;z-index:1;max-width:440px;margin:0 auto;padding:60px 18px
 .star{position:absolute;top:-18px;right:16px;animation:bob 3.2s ease-in-out infinite}
 .stamp{align-self:flex-start;border:2px solid var(--red);color:var(--red);font-size:13px;padding:4px 10px;border-radius:8px;letter-spacing:1px;animation:wiggle 2.4s ease-in-out infinite}
 .kicker{font-size:14px;letter-spacing:2px;color:var(--leaf)}
-h1{margin:0;font-size:44px;line-height:1.1;color:var(--green)}
+h1{margin:0;font-size:40px;line-height:1.15;color:var(--green)}
+h1 em{font-style:normal;color:var(--leaf)}
 h1 span{color:var(--red)}
 .lead{margin:2px 0 0;font-size:15px;line-height:1.6;color:#5A4E45}
 .ticket{display:flex;align-items:stretch;border:2px dashed var(--ink);border-radius:18px;background:#fff}
@@ -77,7 +78,7 @@ button{font:inherit;-webkit-tap-highlight-color:transparent}
 @keyframes rise{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 @keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
 @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-@media (max-width:370px){h1{font-size:38px}.ticket .date{font-size:22px}.ticket .dday{width:62px;font-size:18px}.card{padding:24px 16px 18px}.paper{padding:20px 12px 14px}.tt{grid-template-columns:38px minmax(0,1fr) minmax(0,1fr)}.tt .c{padding:9px 8px}}
+@media (max-width:370px){h1{font-size:35px}.ticket .date{font-size:22px}.ticket .dday{width:62px;font-size:18px}.card{padding:24px 16px 18px}.paper{padding:20px 12px 14px}.tt{grid-template-columns:38px minmax(0,1fr) minmax(0,1fr)}.tt .c{padding:9px 8px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
@@ -96,7 +97,8 @@ button{font:inherit;-webkit-tap-highlight-color:transparent}
     <div class="stamp jua">TOP SECRET · 우리끼리만</div>
     <div style="display:flex;flex-direction:column;gap:8px">
       <div class="kicker jua">가정통신문 제2026-1219호</div>
-      <h1 class="jua"><span>10년 만의</span><br>고2 수학여행</h1>
+      <div class="jua" style="font-size:18px;color:var(--red)">10년 만의 고2 수학여행</div>
+      <h1 class="jua">우리 <em>열여덟</em>에<br>만났는데 벌써<br><span>스물여덟</span>이야</h1>
       <p class="lead">담임 선생님 허락은 안 받았습니다.<br>이제 우리가 어른이라서요.</p>
     </div>
     <div class="ticket">
@@ -168,7 +170,6 @@ button{font:inherit;-webkit-tap-highlight-color:transparent}
       <div class="ln"></div>
       <div><div class="y jua">2026</div><div class="s">야근하는 스물여덟</div></div>
     </div>
-    <div class="jua" style="font-size:17px;line-height:1.5">우리 열여덟에 만났는데<br>벌써 스물여덟이야</div>
   </div>
 
   <div>
